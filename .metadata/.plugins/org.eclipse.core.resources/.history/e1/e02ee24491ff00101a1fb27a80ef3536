@@ -1,0 +1,5 @@
+package com.jsp.entity1;
+
+public class Student {
+
+}

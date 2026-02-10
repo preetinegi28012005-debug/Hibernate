@@ -1,0 +1,24 @@
+package com.jsp.entity1;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		
+		Teacher t = new Teacher(1,"Anshu");
+
+		Student s1 = new Student(201,"Riya",t);
+		Student s2 = new Student(202,"Pooja",t);
+
+		List<Student> list = new ArrayList<>();
+		list.add(s1);
+		list.add(s2);
+		t.setStudents(list);
+
+		em.persist(t);
+
+
+	}
+
+}

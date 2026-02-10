@@ -1,0 +1,5 @@
+package com.jsp.entity2;
+
+public class Employee {
+
+}

@@ -1,0 +1,29 @@
+package com.jsp.entity5;
+
+import java.util.List;
+import javax.persistence.*;
+
+@Entity
+public class College {
+
+    @Id
+    private int cId;
+    private String cName;
+
+    @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private List<Classes> orders;
+
+    public College() {}
+
+    public College(int cId, String cName) {
+        this.cId = cId;
+        this.cName = cName;
+    }
+
+    public int getcId() { return cId; }
+    public void setcId(int cId) { this.cId = cId; }
+    public String getcName() { return cName; }
+    public void setcName(String cName) { this.cName = cName; }
+    public List<Classes> getOrders() { return orders; }
+    public void setOrders(List<Classes> orders) { this.orders = orders; }
+}

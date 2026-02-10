@@ -1,0 +1,44 @@
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.JoinColumn;
+import javax.persistence.OneToOne;
+
+@Entity
+public class Person {
+
+    @Id
+    private int pId;   // manually set karenge
+
+    private String pName;
+
+    @OneToOne
+    @JoinColumn(name = "aadhar_id")
+    private AadharCard aadharCard;
+
+	public int getpId() {
+		return pId;
+	}
+
+	public void setpId(int pId) {
+		this.pId = pId;
+	}
+
+	public String getpName() {
+		return pName;
+	}
+
+	public void setpName(String pName) {
+		this.pName = pName;
+	}
+
+	public AadharCard getAadharCard() {
+		return aadharCard;
+	}
+
+	public void setAadharCard(AadharCard aadharCard) {
+		this.aadharCard = aadharCard;
+	}
+
+    // getters & setters
+    
+}

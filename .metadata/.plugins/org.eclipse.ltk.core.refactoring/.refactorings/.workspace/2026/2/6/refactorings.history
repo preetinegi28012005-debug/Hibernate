@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;Mapping_Assignment&apos; to &apos;OneToMany_Assignment&apos;&#x0D;&#x0A;- Original element: &apos;Mapping_Assignment&apos;&#x0D;&#x0A;- Renamed element: &apos;Mapping_Assignment&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;Mapping_Assignment&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=Mapping_Assignment" name="OneToMany_Assignment" references="true" stamp="1769945897095" version="1.0"/>
+</session>

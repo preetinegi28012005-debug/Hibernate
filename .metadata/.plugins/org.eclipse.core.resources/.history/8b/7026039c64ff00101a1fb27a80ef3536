@@ -1,0 +1,5 @@
+package com.jp.entity;
+
+public class AadharCard {
+
+}

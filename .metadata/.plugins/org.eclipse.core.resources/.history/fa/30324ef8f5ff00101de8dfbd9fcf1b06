@@ -1,0 +1,19 @@
+package com.jsp.entity5;
+
+public class Citizen {
+    private int citizenId;
+    private String name;
+    private Passport passport;
+
+    public Citizen(int citizenId, String name, Passport passport) {
+        this.citizenId = citizenId;
+        this.name = name;
+        this.passport = passport;
+    }
+
+    public void showCitizen() {
+        System.out.println("Citizen ID : " + citizenId);
+        System.out.println("Citizen Name : " + name);
+        passport.showPassport();
+    }
+}

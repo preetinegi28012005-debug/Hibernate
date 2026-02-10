@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;hibernate-setup/src/main/resources/META-INf&apos; to &apos;META-INF&apos;" description="Rename resource &apos;META-INf&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/resources/META-INf" name="META-INF" stamp="1768913820584" updateReferences="true"/>
+</session>

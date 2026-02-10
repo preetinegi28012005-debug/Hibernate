@@ -1,0 +1,16 @@
+@Entity
+public class Teacher {
+
+    @Id
+    private int tId;
+    private String tName;
+
+    @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private List<Student> students;
+
+    public Teacher() {}
+    public Teacher(int tId, String tName) {
+        this.tId = tId;
+        this.tName = tName;
+    }
+}

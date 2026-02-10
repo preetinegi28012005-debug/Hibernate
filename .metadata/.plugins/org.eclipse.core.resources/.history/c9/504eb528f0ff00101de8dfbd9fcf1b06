@@ -1,0 +1,5 @@
+package com.jsp.entity4;
+
+public class RegistrationCertificate {
+
+}

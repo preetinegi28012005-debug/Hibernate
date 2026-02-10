@@ -1,0 +1,36 @@
+package com.jsp.entity;
+
+import java.util.List;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+
+@Entity
+public class Customer {
+
+    @Id
+    private int cId;
+    private String cName;
+    
+    
+	public Customer() {
+		
+	}
+
+
+	public Customer(int cId, String cName) {
+		this.cId = cId;
+		this.cName = cName;
+	}
+
+
+	public void setProduct(List<Product> al) {
+		
+		
+	}
+   
+
+	
+    
+}
+

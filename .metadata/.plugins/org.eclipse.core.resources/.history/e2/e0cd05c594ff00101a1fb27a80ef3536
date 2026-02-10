@@ -1,0 +1,23 @@
+package com.jsp.entity1;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.ManyToOne;
+
+@Entity
+public class Student {
+
+    @Id
+    private int sId;
+    private String sName;
+
+    @ManyToOne
+    private Teacher teacher;
+
+    public Student() {}
+    public Student(int sId, String sName, Teacher teacher) {
+        this.sId = sId;
+        this.sName = sName;
+        this.teacher = teacher;
+    }
+}

@@ -1,0 +1,94 @@
+package com.jsp.entity;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import javax.persistence.EntityManager;
+import javax.persistence.EntityManagerFactory;
+import javax.persistence.EntityTransaction;
+import javax.persistence.Persistence;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        EntityManagerFactory emf =
+                Persistence.createEntityManagerFactory("java");
+        EntityManager em = emf.createEntityManager();
+        EntityTransaction et = em.getTransaction();
+
+        et.begin();
+
+        // ================= 1. Customer - Order =================
+        Customer c1 = new Customer(1, "Preeti");
+
+        OrderEntity o1 = new OrderEntity(101, "Mobile", c1);
+        OrderEntity o2 = new OrderEntity(102, "Laptop", c1);
+
+        List<OrderEntity> orders = new ArrayList<>();
+        orders.add(o1);
+        orders.add(o2);
+        c1.setOrders(orders);
+
+        em.persist(c1);
+
+        // ================= 2. Teacher - Student =================
+        Teacher t1 = new Teacher(1, "Anshu");
+
+        Student s1 = new Student(201, "Riya", t1);
+        Student s2 = new Student(202, "Pooja", t1);
+
+        List<Student> students = new ArrayList<>();
+        students.add(s1);
+        students.add(s2);
+        t1.setStudents(students);
+
+        em.persist(t1);
+
+        // ================= 3. Department - Employee =================
+        Department d1 = new Department(1, "IT");
+
+        Employee e1 = new Employee(301, "Rahul", d1);
+        Employee e2 = new Employee(302, "Aman", d1);
+
+        List<Employee> employees = new ArrayList<>();
+        employees.add(e1);
+        employees.add(e2);
+        d1.setEmployees(employees);
+
+        em.persist(d1);
+
+        // ================= 4. Company - Branch =================
+        Company comp1 = new Company(1, "TCS");
+
+        Branch b1 = new Branch(401, "Delhi", comp1);
+        Branch b2 = new Branch(402, "Noida", comp1);
+
+        List<Branch> branches = new ArrayList<>();
+        branches.add(b1);
+        branches.add(b2);
+        comp1.setBranches(branches);
+
+        em.persist(comp1);
+
+        // ================= 5. Library - Book =================
+        Library lib1 = new Library(1, "Central Library");
+
+        Book bk1 = new Book(501, "Java", lib1);
+        Book bk2 = new Book(502, "Hibernate", lib1);
+
+        List<Book> books = new ArrayList<>();
+        books.add(bk1);
+        books.add(bk2);
+        lib1.setBooks(books);
+
+        em.persist(lib1);
+
+        et.commit();
+
+        em.close();
+        emf.close();
+
+        System.out.println("✅ All 5 OneToMany projects inserted successfully");
+    }
+}

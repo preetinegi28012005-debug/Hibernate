@@ -1,0 +1,28 @@
+package com.jsp.entity;
+
+import javax.persistence.EntityManager;
+import javax.persistence.EntityManagerFactory;
+import javax.persistence.EntityTransaction;
+import javax.persistence.Persistence;
+
+public class Operation {
+
+    EntityManagerFactory emf =
+            Persistence.createEntityManagerFactory("java");
+
+    public void insert(Person person) {
+
+        EntityManager entityManager = emf.createEntityManager();
+        EntityTransaction entityTransaction = entityManager.getTransaction();
+
+        Person p1 = new Person(1, "Preeti");
+
+        AadharCard a1 = new AadharCard(101, 123456789012L, p1);
+
+        p1.setAadharCard(a1);
+
+        entityTransaction.begin();
+        entityManager.merge(p1);
+        entityTransaction.commit();
+    }
+}

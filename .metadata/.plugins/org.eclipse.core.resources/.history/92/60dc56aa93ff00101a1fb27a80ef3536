@@ -1,0 +1,19 @@
+package com.jsp.entity1;
+
+import com.jsp.entity.Customer;
+import com.jsp.entity.Operation;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	Teacher c = new Teacher();
+	
+	Operation op = new Operation();	
+	
+	op.insert();
+	
+	}
+
+}

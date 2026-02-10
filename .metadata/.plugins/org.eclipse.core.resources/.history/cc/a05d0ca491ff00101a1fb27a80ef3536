@@ -1,0 +1,26 @@
+package com.jsp.entity1;
+
+import javax.persistence.CascadeType;
+import javax.persistence.Entity;
+import javax.persistence.FetchType;
+import javax.persistence.Id;
+import javax.persistence.OneToMany;
+
+import antlr.collections.List;
+
+@Entity
+public class Teacher {
+
+    @Id
+    private int tId;
+    private String tName;
+
+    @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private List students;
+
+    public Teacher() {}
+    public Teacher(int tId, String tName) {
+        this.tId = tId;
+        this.tName = tName;
+    }
+}

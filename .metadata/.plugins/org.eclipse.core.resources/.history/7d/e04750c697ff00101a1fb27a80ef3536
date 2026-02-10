@@ -1,0 +1,51 @@
+package com.jsp.entity;
+
+import javax.persistence.CascadeType;
+import javax.persistence.Entity;
+import javax.persistence.FetchType;
+import javax.persistence.Id;
+import javax.persistence.OneToOne;
+
+@Entity
+public class Person {
+
+    @Id
+    private int pId;
+    private String pName;
+
+    @OneToOne(cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private AadharCard aadharCard;
+
+    public int getpId() {
+        return pId;
+    }
+
+    public void setpId(int pId) {
+        this.pId = pId;
+    }
+
+    public String getpName() {
+        return pName;
+    }
+
+    public void setpName(String pName) {
+        this.pName = pName;
+    }
+
+    public AadharCard getAadharCard() {
+        return aadharCard;
+    }
+
+    public void setAadharCard(AadharCard aadharCard) {
+        this.aadharCard = aadharCard;
+    }
+
+    public Person() {
+    }
+
+    public Person(int pId, String pName) {
+        super();
+        this.pId = pId;
+        this.pName = pName;
+    }
+}

@@ -1,0 +1,14 @@
+@Entity
+public class Person {
+
+    @Id
+    private int pId;   // manually set karenge
+
+    private String pName;
+
+    @OneToOne
+    @JoinColumn(name = "aadhar_id")
+    private AadharCard aadharCard;
+
+    // getters & setters
+}
